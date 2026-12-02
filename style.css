@@ -7,3 +7,101 @@ body
     margin: 0px;
     padding: 20px;
 }
+
+h1
+{
+    color: #DC052D;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+#game-section
+{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+#clicker
+{
+    flex: 1;
+    background-color: #303642;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+#upgrades
+{
+    width: 280px;
+    background-color: #303642;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#click-button
+{
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    cursor: pointer;
+}
+
+#click-button img
+{
+    width: 250px;
+    height: 250px;
+    cursor: pointer;
+}
+
+#stats
+{
+    margin-bottom: 20px;
+}
+
+#score
+{
+    font-size: 48px;
+    color: #DC052D;
+    margin: 0px;
+}
+
+#upgrades h2
+{
+    color: #DC052D;
+    font-size: 24px;
+    margin-top: 0px;
+}
+
+#upgrade-list
+{
+    margin-top: 20px;
+    text-align: left;
+}
+
+#upgrade-card
+{
+    background-color: #171B28;
+    padding: 15px;
+    margin-top: 15px;
+    border: 2px solid #DC052D;
+    border-radius: 10px;
+}
+
+#buy-upgrade
+{
+    background-color: #DC052D;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.disabled
+{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
